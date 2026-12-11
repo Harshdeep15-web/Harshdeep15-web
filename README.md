@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Harshdeep15-web
+- 👋 Hi, I’m @Harsh-web
 - 👀 I’m interested in ...Coding
 - 🌱 I’m currently learning ...Python,HTML,CSS
 - 💞️ I’m looking to collaborate on ...Google
